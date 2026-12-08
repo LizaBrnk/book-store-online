@@ -17,11 +17,7 @@ public class BookRepositoryImpl implements BookRepository {
     @Override
     @Transactional
     public Book save(Book book) {
-        if (book.getId() == null) {
-            entityManager.persist(book);
-            return book;
-        }
-
+        entityManager.persist(book);
         return entityManager.merge(book);
     }
 
