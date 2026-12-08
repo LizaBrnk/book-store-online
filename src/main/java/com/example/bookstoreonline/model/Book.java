@@ -16,8 +16,6 @@ import lombok.Setter;
 @Table(name = "books")
 @Getter
 @Setter
-@NoArgsConstructor
-@AllArgsConstructor
 public class Book {
 
     @Id

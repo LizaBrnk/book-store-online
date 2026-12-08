@@ -10,7 +10,6 @@ import org.springframework.transaction.annotation.Transactional;
 
 @Repository
 public class BookRepositoryImpl implements BookRepository {
-
     @PersistenceContext
     private EntityManager entityManager;
 

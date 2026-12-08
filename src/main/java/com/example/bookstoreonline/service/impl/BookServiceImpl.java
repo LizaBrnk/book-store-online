@@ -4,15 +4,13 @@ import com.example.bookstoreonline.model.Book;
 import com.example.bookstoreonline.repository.BookRepository;
 import com.example.bookstoreonline.service.BookService;
 import java.util.List;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
 @Service
+@RequiredArgsConstructor
 public class BookServiceImpl implements BookService {
     private final BookRepository bookRepository;
-
-    public BookServiceImpl(BookRepository bookRepository) {
-        this.bookRepository = bookRepository;
-    }
 
     @Override
     public Book save(Book book) {
