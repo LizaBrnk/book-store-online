@@ -1,7 +1,6 @@
 package com.example.bookstoreonline.repository;
 
 import com.example.bookstoreonline.model.Book;
-
 import java.util.List;
 
 public interface BookRepository {

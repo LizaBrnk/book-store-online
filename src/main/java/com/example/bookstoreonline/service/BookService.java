@@ -1,7 +1,6 @@
 package com.example.bookstoreonline.service;
 
 import com.example.bookstoreonline.model.Book;
-
 import java.util.List;
 
 public interface BookService {
