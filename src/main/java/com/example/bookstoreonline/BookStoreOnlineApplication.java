@@ -18,15 +18,13 @@ public class BookStoreOnlineApplication {
     @Bean
     public CommandLineRunner commandLineRunner(BookService bookService) {
         return args -> {
-            Book book = new Book(
-                    null,
-                    "Clean Code",
-                    "Robert C. Martin",
-                    "9780132350884",
-                    new BigDecimal("25.99"),
-                    "A handbook of agile software craftsmanship",
-                    "clean-code.jpg"
-            );
+            Book book = new Book();
+            book.setTitle("Clean Code");
+            book.setAuthor("Robert C. Martin");
+            book.setIsbn("9780132350884");
+            book.setPrice(new BigDecimal("25.99"));
+            book.setDescription("A handbook of agile software craftsmanship");
+            book.setCoverImage("clean-code.jpg");
 
             bookService.save(book);
 
